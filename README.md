@@ -56,7 +56,7 @@ openshift-portable-lab-ea3/
 │   └── modelo-entidad-relacion.md                             # Modelo ER en Mermaid, DDL SQL y Diccionario
 ├── documentacion/
 │   ├── README.md                                              # Índice de entregables documentales
-│   ├── EVA03_OLGUIN_SEBASTIAN.docx                            # Informe Técnico Final EA3
+│   ├── EA_FINAL_OLGUIN_SEBASTIAN.docx                            # Informe Técnico Final EA3
 │   ├── Informe_Ejecutivo_EA3.docx                             # Informe Ejecutivo (2 páginas, audiencia gerencial)
 │   └── Manual_Usuario_Laboratorio_OpenShift_Local.docx        # Manual de Usuario y Guía Rápida Comercial
 └── video/
